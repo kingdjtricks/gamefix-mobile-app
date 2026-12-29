@@ -30,7 +30,13 @@ export function AuthFormScreen({ mode }: AuthFormScreenProps) {
 
   return (
     <main className="auth-screen">
-      <img className="auth-logo" src="/logos/gamefix-bets-logo.png" alt="GameFix" />
+      <img
+        className="auth-logo"
+        src="/gamefix-wordmark-800.png"
+        srcSet="/gamefix-wordmark-800.png 800w, /gamefix-wordmark.png 1600w"
+        sizes="(min-width: 900px) 420px, 84vw"
+        alt="GameFix"
+      />
       <h1>{mode === 'signin' ? 'Continue with GameFix ID' : 'Create a GameFix ID'}</h1>
       <p className="auth-lead">
         Esports login accepts username or email. Bets, Games, and Gifts currently sign in with email on each live site.

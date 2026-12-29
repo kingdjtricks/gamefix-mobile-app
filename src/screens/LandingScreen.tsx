@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { CrestCarousel } from '../components/CrestCarousel'
 import { PLATFORMS } from '../lib/platforms'
 import { signInWithApple } from '../lib/appleSignIn'
 import { useAppState } from '../state/AppState'
@@ -47,9 +46,13 @@ export function LandingScreen() {
 
   return (
     <main className="landing">
-      <CrestCarousel />
-      <h1 className="wordmark">
-        GAME<span>FIX</span>
+      <h1 className="landing-wordmark">
+        <img
+          src="/gamefix-wordmark-800.png"
+          srcSet="/gamefix-wordmark-800.png 800w, /gamefix-wordmark.png 1600w"
+          sizes="(min-width: 900px) 520px, 88vw"
+          alt="GameFix"
+        />
       </h1>
       <p className="tagline">One App. Every GameFix Platform.</p>
 

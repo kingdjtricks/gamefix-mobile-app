@@ -15,7 +15,7 @@ The Capacitor/Vite app in the repository root is hosted separately at [https://a
 | `delete-account.html` | Public account-deletion URL (required by Google Play) |
 | `styles.css` | Shared dark GameFix theme |
 
-Logo and icon files in `assets/` are copies of the existing GameFix assets from `public/`.
+The header and home hero use the umbrella GameFix wordmark (`assets/gamefix-wordmark.png` and `assets/gamefix-wordmark-800.png`). Platform cards keep the existing Bets, Esports, Games, and Gifts shields copied from `public/`.
 
 ## Hosting on AWS Amplify
 
