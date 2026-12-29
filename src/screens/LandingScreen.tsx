@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { CrestCarousel } from '../components/CrestCarousel'
 import { PLATFORMS } from '../lib/platforms'
 import { signInWithApple } from '../lib/appleSignIn'
 import { useAppState } from '../state/AppState'
@@ -54,6 +55,7 @@ export function LandingScreen() {
           alt="GameFix"
         />
       </h1>
+      <CrestCarousel />
       <p className="tagline">One App. Every GameFix Platform.</p>
 
       <div className="shield-grid">
