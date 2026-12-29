@@ -49,7 +49,7 @@ npm run preview
 
 ## App shell behavior
 
-- Rotating hero crest cycles Bets → Esports → Games → Gifts every 10 seconds, with tap-to-switch and a 4-dot indicator.
+- Landing shows the umbrella GameFix wordmark, with the rotating crest underneath cycling Bets → Esports → Games → Gifts every 10 seconds. Sign-in shows the wordmark only. Per-platform shields stay on the hub cards and tab bar.
 - After sign-in or preview, the Home Hub shows a 2×2 launcher and the persistent 4-tab bar.
 - **Bets / Games / Gifts** load the live mobile sites inside the shell.
 - **Esports** on mobile or native jumps to `https://gamefixesports.com/signin`. Desktop/web keeps the normal Esports homepage.

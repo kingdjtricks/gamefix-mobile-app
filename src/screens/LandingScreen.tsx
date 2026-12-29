@@ -47,10 +47,15 @@ export function LandingScreen() {
 
   return (
     <main className="landing">
-      <CrestCarousel />
-      <h1 className="wordmark">
-        GAME<span>FIX</span>
+      <h1 className="landing-wordmark">
+        <img
+          src="/gamefix-wordmark-800.png"
+          srcSet="/gamefix-wordmark-800.png 800w, /gamefix-wordmark.png 1600w"
+          sizes="(min-width: 900px) 520px, 88vw"
+          alt="GameFix"
+        />
       </h1>
+      <CrestCarousel />
       <p className="tagline">One App. Every GameFix Platform.</p>
 
       <div className="shield-grid">

@@ -158,6 +158,16 @@ a {
   font-size: 12px;
 }
 
+.landing-wordmark {
+  margin: 12px 0 0;
+  width: min(100%, 420px);
+}
+
+.landing-wordmark img {
+  width: 100%;
+  height: auto;
+}
+
 .wordmark {
   margin: 8px 0 0;
   letter-spacing: 0.08em;
@@ -170,7 +180,7 @@ a {
 }
 
 .tagline {
-  margin: 2px 0 10px;
+  margin: 10px 0 10px;
   font-size: 14px;
 }
 
@@ -581,10 +591,15 @@ a {
 }
 
 .platform-loading img,
-.platform-fallback img,
-.auth-logo {
+.platform-fallback img {
   width: 96px;
   height: 96px;
+  object-fit: contain;
+}
+
+.auth-logo {
+  width: min(100%, 360px);
+  height: auto;
   object-fit: contain;
 }
 
@@ -842,5 +857,13 @@ a {
   .crest-hero {
     width: 240px;
     height: 240px;
+  }
+
+  .landing-wordmark {
+    width: min(100%, 520px);
+  }
+
+  .auth-logo {
+    width: min(100%, 420px);
   }
 }
